@@ -1,0 +1,60 @@
+body {
+    background-color: aqua;
+    background-image: radial-gradient(circle,white 2px, transparent 3px);
+    background-size: 50px 40px;
+    background-repeat: repeat;
+    background-position: top center;
+    background-attachment: fixed;
+}
+.weather-app {
+    width: 400px;
+    border: 3px solid white;
+    background-image: linear-gradient(to bottom left );
+}
+h1:hover{
+    color: red;
+    background-image: linear-gradient(blue,white);
+    background-color: blue;
+    
+}
+.weather-icon {
+ font-size: 80px; 
+ animation: floatCloud 3s infinite alternate;  
+}
+@keyframes floatcloud {
+    
+}
+form {
+    transform: translateY(0);
+
+}
+to {
+    transform: translateY(20px);
+}
+.forecast-section {
+    width: 600px;
+    border: 3px solid white;
+    border-radius: 15px;
+    background-image: radial-gradient(circle,white,#add8e6);
+    color: blueviolet;
+}
+.day1:hover {
+background-color: yellow;
+
+}
+.day2:hover {
+    background-color: aliceblue;
+    
+}
+.day3:hover {
+    background-color: mediumblue;
+}
+.day4:hover {
+    background-color: whitesmoke;
+
+}
+.day5:hover {
+    background-color: black;
+    background-image: linear-gradient(top right  white,black);
+}
+
